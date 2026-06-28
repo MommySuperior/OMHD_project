@@ -95,12 +95,12 @@ By comparing clusters, looking at snippets of the text documents in the interact
   
 To view the interactive figures, you can ctrl + click on the links below, then right-click the file name at the top and click "Open in Integrated Browser"  
   
-[Reddit documents visualization (interactive)](.\output\figures\reddit_documents.html)  
-[X documents visualization (interactive)](.\output\figures\twitter_documents.html)  
-[LinkedIn documents visualization (interactive)](.\output\figures\linkedin_documents.html)  
+[Reddit documents visualization (interactive)](./output/figures/reddit_documents.html)  
+[X documents visualization (interactive)](./output/figures/twitter_documents.html)  
+[LinkedIn documents visualization (interactive)](./output/figures/linkedin_documents.html)  
   
 **Reddit**  
-![Reddit documents visualization (static)](.\output\figures\reddit_documents.png) 
+![Reddit documents visualization (static)](./output/figures/reddit_documents.png) 
 *Reddit documents visualization (static)*
     
 | Topic nr. | File count | BERTopic label | Alternative label | Topic words |  
@@ -129,7 +129,7 @@ The topics on Reddit are typified by widely spread and relatively distinct clust
 Amongst all Reddit topics, asking questions, sharing personal experiences, and addressing niche themes or topics such as specific demographics, geographical locations, or hobby-related themes in relation to mental health are the most prevalent recurring practices. Posts largely contain informal language and, depending on the topic, abbreviations like "dm" and "cmh". Some posts also contain slang words or alternatively spelled words such as "boyz", as well as emojis. URLs are more rare in Reddit posts about mental health and hashtags are not supported on Reddit.  
   
 **X**  
-![X documents visualization (static)](.\output\figures\twitter_documents.png)  
+![X documents visualization (static)](./output/figures/twitter_documents.png)  
 *X documents visualization (static)*
   
 | Topic nr. | File count | BERTopic label | Alternative label | Topic words |  
@@ -158,7 +158,7 @@ X shows a combination of isolated and distinct clusters as well as widely disper
 Overall, posts on X largely contain links to external sources and hashtags. Posts often refer to an external page as a source for more information about the topic introduced in the post. Many posts across different topics refer to Mental Health Awareness Month and include corresponding hashtags. Some posts tag other X accounts, namely organizations and authorities. In general, posts are largely uploaded by mental health care organizations, governmental organizations, local authorities, and NGOs. Looking at the text documents, a relevant number of posts includes emojis and abbreviations of states or organizations.  
   
 **LinkedIn**  
-![LinkedIn documents visualization (static)](.\output\figures\linkedin_documents.png)  
+![LinkedIn documents visualization (static)](./output/figures/linkedin_documents.png)  
  *LinkedIn documents visualization (static)*
    
 | Topic nr. | File count | BERTopic label | Alternative label | Topic words |  
